@@ -1,0 +1,11 @@
+.customers-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.customers-count {
+  font-size: 12px;
+  color: var(--text-muted);
+}

@@ -1,0 +1,378 @@
+import type { Order } from '../types'
+
+export const orders: Order[] = [
+  {
+    id: 'ord-001',
+    customerId: 'cust-01',
+    items: [
+      { productId: 'prod-01', quantity: 2, unitPrice: 8000 },
+      { productId: 'prod-11', quantity: 1, unitPrice: 6000 },
+    ],
+    total: 22000,
+    status: 'completed',
+    createdAt: '2025-10-12',
+  },
+  {
+    id: 'ord-002',
+    customerId: 'cust-01',
+    items: [
+      { productId: 'prod-17', quantity: 1, unitPrice: 85000 },
+    ],
+    total: 85000,
+    status: 'completed',
+    createdAt: '2025-12-20',
+  },
+  {
+    id: 'ord-003',
+    customerId: 'cust-02',
+    items: [
+      { productId: 'prod-05', quantity: 1, unitPrice: 25000 },
+      { productId: 'prod-06', quantity: 3, unitPrice: 10000 },
+    ],
+    total: 55000,
+    status: 'completed',
+    createdAt: '2025-11-03',
+  },
+  {
+    id: 'ord-004',
+    customerId: 'cust-02',
+    items: [
+      { productId: 'prod-14', quantity: 1, unitPrice: 45000 },
+    ],
+    total: 45000,
+    status: 'processing',
+    createdAt: '2026-03-15',
+  },
+  {
+    id: 'ord-005',
+    customerId: 'cust-03',
+    items: [
+      { productId: 'prod-08', quantity: 2, unitPrice: 22000 },
+      { productId: 'prod-10', quantity: 4, unitPrice: 9000 },
+    ],
+    total: 80000,
+    status: 'completed',
+    createdAt: '2025-11-25',
+  },
+  {
+    id: 'ord-006',
+    customerId: 'cust-03',
+    items: [
+      { productId: 'prod-02', quantity: 1, unitPrice: 15000 },
+      { productId: 'prod-04', quantity: 1, unitPrice: 18000 },
+    ],
+    total: 33000,
+    status: 'pending',
+    createdAt: '2026-03-22',
+  },
+  {
+    id: 'ord-007',
+    customerId: 'cust-04',
+    items: [
+      { productId: 'prod-15', quantity: 1, unitPrice: 55000 },
+      { productId: 'prod-16', quantity: 1, unitPrice: 30000 },
+    ],
+    total: 85000,
+    status: 'completed',
+    createdAt: '2025-12-08',
+  },
+  {
+    id: 'ord-008',
+    customerId: 'cust-04',
+    items: [
+      { productId: 'prod-12', quantity: 3, unitPrice: 4500 },
+      { productId: 'prod-13', quantity: 2, unitPrice: 3500 },
+    ],
+    total: 20500,
+    status: 'completed',
+    createdAt: '2026-01-20',
+  },
+  {
+    id: 'ord-009',
+    customerId: 'cust-04',
+    items: [
+      { productId: 'prod-18', quantity: 1, unitPrice: 40000 },
+    ],
+    total: 40000,
+    status: 'pending',
+    createdAt: '2026-03-25',
+  },
+  {
+    id: 'ord-010',
+    customerId: 'cust-05',
+    items: [
+      { productId: 'prod-09', quantity: 2, unitPrice: 14000 },
+      { productId: 'prod-11', quantity: 2, unitPrice: 6000 },
+    ],
+    total: 40000,
+    status: 'completed',
+    createdAt: '2025-12-15',
+  },
+  {
+    id: 'ord-011',
+    customerId: 'cust-05',
+    items: [
+      { productId: 'prod-01', quantity: 5, unitPrice: 8000 },
+    ],
+    total: 40000,
+    status: 'processing',
+    createdAt: '2026-03-18',
+  },
+  {
+    id: 'ord-012',
+    customerId: 'cust-06',
+    items: [
+      { productId: 'prod-07', quantity: 1, unitPrice: 35000 },
+      { productId: 'prod-05', quantity: 1, unitPrice: 25000 },
+    ],
+    total: 60000,
+    status: 'completed',
+    createdAt: '2026-01-10',
+  },
+  {
+    id: 'ord-013',
+    customerId: 'cust-06',
+    items: [
+      { productId: 'prod-17', quantity: 1, unitPrice: 85000 },
+      { productId: 'prod-03', quantity: 2, unitPrice: 12000 },
+    ],
+    total: 109000,
+    status: 'pending',
+    createdAt: '2026-03-28',
+  },
+  {
+    id: 'ord-014',
+    customerId: 'cust-07',
+    items: [
+      { productId: 'prod-08', quantity: 1, unitPrice: 22000 },
+    ],
+    total: 22000,
+    status: 'completed',
+    createdAt: '2026-01-05',
+  },
+  {
+    id: 'ord-015',
+    customerId: 'cust-07',
+    items: [
+      { productId: 'prod-14', quantity: 1, unitPrice: 45000 },
+      { productId: 'prod-16', quantity: 1, unitPrice: 30000 },
+    ],
+    total: 75000,
+    status: 'processing',
+    createdAt: '2026-03-12',
+  },
+  {
+    id: 'ord-016',
+    customerId: 'cust-08',
+    items: [
+      { productId: 'prod-02', quantity: 3, unitPrice: 15000 },
+      { productId: 'prod-01', quantity: 2, unitPrice: 8000 },
+    ],
+    total: 61000,
+    status: 'completed',
+    createdAt: '2026-01-18',
+  },
+  {
+    id: 'ord-017',
+    customerId: 'cust-08',
+    items: [
+      { productId: 'prod-06', quantity: 4, unitPrice: 10000 },
+    ],
+    total: 40000,
+    status: 'cancelled',
+    createdAt: '2026-02-25',
+  },
+  {
+    id: 'ord-018',
+    customerId: 'cust-09',
+    items: [
+      { productId: 'prod-10', quantity: 6, unitPrice: 9000 },
+      { productId: 'prod-09', quantity: 1, unitPrice: 14000 },
+    ],
+    total: 68000,
+    status: 'completed',
+    createdAt: '2026-01-28',
+  },
+  {
+    id: 'ord-019',
+    customerId: 'cust-09',
+    items: [
+      { productId: 'prod-18', quantity: 2, unitPrice: 40000 },
+    ],
+    total: 80000,
+    status: 'pending',
+    createdAt: '2026-03-20',
+  },
+  {
+    id: 'ord-020',
+    customerId: 'cust-10',
+    items: [
+      { productId: 'prod-15', quantity: 1, unitPrice: 55000 },
+    ],
+    total: 55000,
+    status: 'completed',
+    createdAt: '2026-02-05',
+  },
+  {
+    id: 'ord-021',
+    customerId: 'cust-10',
+    items: [
+      { productId: 'prod-11', quantity: 3, unitPrice: 6000 },
+      { productId: 'prod-12', quantity: 2, unitPrice: 4500 },
+      { productId: 'prod-13', quantity: 4, unitPrice: 3500 },
+    ],
+    total: 41000,
+    status: 'processing',
+    createdAt: '2026-03-10',
+  },
+  {
+    id: 'ord-022',
+    customerId: 'cust-11',
+    items: [
+      { productId: 'prod-04', quantity: 2, unitPrice: 18000 },
+      { productId: 'prod-03', quantity: 1, unitPrice: 12000 },
+    ],
+    total: 48000,
+    status: 'completed',
+    createdAt: '2026-02-10',
+  },
+  {
+    id: 'ord-023',
+    customerId: 'cust-11',
+    items: [
+      { productId: 'prod-07', quantity: 1, unitPrice: 35000 },
+    ],
+    total: 35000,
+    status: 'pending',
+    createdAt: '2026-03-26',
+  },
+  {
+    id: 'ord-024',
+    customerId: 'cust-12',
+    items: [
+      { productId: 'prod-17', quantity: 1, unitPrice: 85000 },
+      { productId: 'prod-14', quantity: 1, unitPrice: 45000 },
+    ],
+    total: 130000,
+    status: 'completed',
+    createdAt: '2026-02-18',
+  },
+  {
+    id: 'ord-025',
+    customerId: 'cust-12',
+    items: [
+      { productId: 'prod-08', quantity: 1, unitPrice: 22000 },
+      { productId: 'prod-09', quantity: 2, unitPrice: 14000 },
+    ],
+    total: 50000,
+    status: 'cancelled',
+    createdAt: '2026-03-05',
+  },
+  {
+    id: 'ord-026',
+    customerId: 'cust-13',
+    items: [
+      { productId: 'prod-01', quantity: 4, unitPrice: 8000 },
+      { productId: 'prod-02', quantity: 2, unitPrice: 15000 },
+    ],
+    total: 62000,
+    status: 'completed',
+    createdAt: '2026-02-20',
+  },
+  {
+    id: 'ord-027',
+    customerId: 'cust-13',
+    items: [
+      { productId: 'prod-05', quantity: 2, unitPrice: 25000 },
+    ],
+    total: 50000,
+    status: 'processing',
+    createdAt: '2026-03-16',
+  },
+  {
+    id: 'ord-028',
+    customerId: 'cust-14',
+    items: [
+      { productId: 'prod-16', quantity: 2, unitPrice: 30000 },
+      { productId: 'prod-15', quantity: 1, unitPrice: 55000 },
+    ],
+    total: 115000,
+    status: 'completed',
+    createdAt: '2026-03-02',
+  },
+  {
+    id: 'ord-029',
+    customerId: 'cust-14',
+    items: [
+      { productId: 'prod-10', quantity: 3, unitPrice: 9000 },
+      { productId: 'prod-11', quantity: 1, unitPrice: 6000 },
+    ],
+    total: 33000,
+    status: 'pending',
+    createdAt: '2026-03-24',
+  },
+  {
+    id: 'ord-030',
+    customerId: 'cust-15',
+    items: [
+      { productId: 'prod-18', quantity: 1, unitPrice: 40000 },
+      { productId: 'prod-06', quantity: 2, unitPrice: 10000 },
+    ],
+    total: 60000,
+    status: 'completed',
+    createdAt: '2026-03-12',
+  },
+  {
+    id: 'ord-031',
+    customerId: 'cust-15',
+    items: [
+      { productId: 'prod-02', quantity: 1, unitPrice: 15000 },
+      { productId: 'prod-04', quantity: 1, unitPrice: 18000 },
+      { productId: 'prod-12', quantity: 2, unitPrice: 4500 },
+    ],
+    total: 42000,
+    status: 'pending',
+    createdAt: '2026-03-27',
+  },
+  {
+    id: 'ord-032',
+    customerId: 'cust-01',
+    items: [
+      { productId: 'prod-03', quantity: 3, unitPrice: 12000 },
+    ],
+    total: 36000,
+    status: 'processing',
+    createdAt: '2026-03-20',
+  },
+  {
+    id: 'ord-033',
+    customerId: 'cust-03',
+    items: [
+      { productId: 'prod-14', quantity: 1, unitPrice: 45000 },
+    ],
+    total: 45000,
+    status: 'completed',
+    createdAt: '2026-02-12',
+  },
+  {
+    id: 'ord-034',
+    customerId: 'cust-05',
+    items: [
+      { productId: 'prod-17', quantity: 1, unitPrice: 85000 },
+    ],
+    total: 85000,
+    status: 'cancelled',
+    createdAt: '2026-01-30',
+  },
+  {
+    id: 'ord-035',
+    customerId: 'cust-09',
+    items: [
+      { productId: 'prod-07', quantity: 1, unitPrice: 35000 },
+      { productId: 'prod-06', quantity: 2, unitPrice: 10000 },
+    ],
+    total: 55000,
+    status: 'completed',
+    createdAt: '2026-03-08',
+  },
+]
